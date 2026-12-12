@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#f5f3ef">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="衣橱">
+<meta name="description" content="按天气帮你搭配衣服的衣橱助手">
+<title>衣橱</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">衣橱</header>
+  <main id="scroll">
+    <div id="pane"></div>
+  </main>
+  <button id="fab" aria-label="添加衣物">＋</button>
+  <nav id="tabbar"></nav>
+</div>
+<div id="overlay"></div>
+<div id="sheet"></div>
+<div id="toast"></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
